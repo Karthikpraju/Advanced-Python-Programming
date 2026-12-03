@@ -1,0 +1,17 @@
+#online store has list of product prices the system should have
+#add 18% gst every product
+#consider only products costing more than rupess 500 after gst
+
+from functools import reduce
+prices=list(map(float,input("enter product prices:").split()))
+
+prices_with_gst=list(map(lambda x:x* 1.18,prices))
+
+filtered_prices=list(filter(lambda x:x>500,prices_with_gst))
+                     
+total=reduce(lambda x,y:x+y,filtered_prices,0)
+
+print("original price:",prices)
+print("prices with GST:",prices_with_gst)
+print("products above $500:",filtered_prices)
+print("Total:",round(total,2))                    

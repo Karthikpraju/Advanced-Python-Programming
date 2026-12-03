@@ -1,0 +1,209 @@
+Instead of using one pointer(index) we use two pointers(two variables).In an array, list or string
+
+Types of Two pointer:
+Opp direction
+Same direction
+Fast and slow pointer
+Sliding window
+Multiple pointer
+Partition pointer
+
+
+
+
+Searching is the process of finding the particular element from a collection of data
+It checks whether the required item is present or not in a list of data
+It is a process of locating a specific item from a collection of items
+Types of searching:
+Linear Search
+Binary Search
+Jump Search
+Intercoalition search
+Exponential search
+Fibonacci search
+Hash search
+Bfs (Breadth first search)
+DFS (Depth first search)
+
+Which to use at what situation
+Linear search: When data is small example: finding any student from a small group
+Binary search: When data is sorted example: finding any student with any appropriate mark among a large group
+
+Jump search: Huge sorted data
+Intercoalition :When data is distributed uniformly
+Exponential search: When size of the data is unknown
+BFS Or DFS: When the data is in tree structure
+Hashing: When we want to look up the data fast
+
+Linear Search:
+It check each element one by one from the beginning until the required element is found or when the list ends.It moves in a straight line.
+It never skips any element here.
+Example: Inventory management
+
+Flow:
+START
+|
+Take list
+|
+Take target
+|
+Compare element
+|
+Found?
+|
+Yes print Found,stop
+|
+No
+|
+Next element
+|
+Proceed till the end till found the target
+|
+Not found,print Target not found
+|
+Stop
+
+Binary Search:
+It is a searching algorithm that repeatedly divides a sorted list into two halves until the target element is found. Instead of checking every element one by one we will use this binary search algorithm.
+
+Flow:
+Start
+|
+Sorted list
+|
+low=0
+high=n-1
+|
+Find middle
+|
+Target==middle
+|
+Yes
+| 
+Found
+|
+Stop
+|
+No
+|
+Target>middle
+|
+yes
+|
+Search right half
+|
+no 
+|
+Search left half
+|
+Repeat
+
+Algorithm:
+Step 1:Start
+Step 2:Take sorted list
+Step 3:Set low=0;high=last index
+Step 4:Find middle number->middle=(low + high)//2
+Step 5:If middle element==target
+       print found and stop
+Step 6:If target>middle element(search right half)
+        low=middle+1
+Step 7:If target<middle element(search left half)
+       high=middle-1
+Step 8:Repeat until->low>high
+Step 10:End
+
+Sorting
+Process of arranging the data in specific order
+Types of sorting:
+1.Bubble sort: Small datasets For example:10 persons are there, we need to sort them by comparing each of them, in such situation bubble sort can be used
+2.Selection sort: To select the smallest element(when minimizing the number of swap) For example: In a super market, for finding a product with minimum amount we randomly check the price of each and every product and selects the one with minimum price.
+3.Insertion sort: When data is already sorted or nearly sorted. For example: While playing an online game each player would have any score and these scores are being considered as key and inserted to the top list
+4.Merge sort: When the data set is large(when we need stable and when we need to sort the data fast).For example : Consider two teachers each haves 25 papers to correct and after completing its corrections and it by combining and sorting will be done to make it in an order 
+5.Quick sort: When the data set is large and when average speed is required).For example in a clothes store to sort the clothes on the basis of its size,for that it is sorted by considering any particular size and keeps above it on one side and below it on another side
+6.Heap sort: When guaranteed performance and low extra memory are needed
+
+
+
+
+Remember : Tuple swap
+
+
+Greedy Algorithm:
+It is the problem solving technique in which we make the best possible choice at the current step. It takes the maximum immediate benefit
+
+First start with one note
+|
+We find the best available choice and take that
+|
+We will remove the used coin from consideration
+|
+we will repeat until the problem is solved
+
+
+Leetcode problem happy number , perfect number, ugly number, maximum swap. Take note on these questions
+
+
+Dynamic Programing:
+To identify a dp prob we have to check whether the problem is asking for maximum, minimum, count or best result
+When the same sub problem appears multiple times 
+Whether the larger problem can be built on smaller sub problems
+When you can define a state and a transition between the states
+
+Features       Direction/Method   Storing the result            Speed
+
+Recursion     Top to bottom       Will not store               Slow
+Memoization    Top to bottom       Will not store               Fast
+Tabulation     Bottom to top       It will store                Fast
+Space Optimization Bottom to top   Only for required values     Fastest one and memory efficient
+
+Fibonacci:
+def fibo(position):	
+    dp=[0]*position
+    dp[0]=1
+    dp[1]=1
+    for i in range(2,position):
+        dp[i]=dp[i-1]+dp[i-2]
+      
+    print(dp[-1])
+
+fibo(9)
+
+
+Matrix Dynamic Programing:
+It is used when the problem is based on 2D grid. The answer for one cell depends on answer from its neighbouring cells.
+when the question the words like grid matrix robot maze board park sell and directions like top, up, down, right, left
+
+Optimization:
+
+Space optimization:
+Instead of 100*100 dp it keeps only previous and the current
+Binary Search + Dp:
+Job scheduling
+Instead of checking every previous job it finds the next compatible job quickly
+
+Prefix sum optimization:
+Instead of repeatedly adding. For example 2+3+5+6 it stores the cumulative sum once
+
+Deque Optimization:
+It is useful when the dp needs maximum, minimum inside a sliding window. Instead of checking every element, it maintains the answer in the deque
+
+Backtracking:
+It is used to solve the problems by trying every possible solution one by one. If it doesn't work we go back to the previous step and try another solution.
+When to use:
+When multiple choice exist then we need to explore all the possibilities, from that we have to find one or all valid solutions. Here the wrong decision should be undo.
+
+
+
+Recursion                                                                                Backtracking
+The function calls itself                                                                The function calls itself + undo
+Solves small problems                                                                     Explores all the possibilities
+
+Steps for backtracking:
+1.Choose
+2.Explore
+3.Backtrack(unchoose)
+                       
+    
+
+
+

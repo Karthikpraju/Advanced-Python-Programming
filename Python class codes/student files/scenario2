@@ -1,0 +1,29 @@
+#an Mca student may study a different number of subjects depending on the semeseter
+# the university wants to program that can calculate the students's percentage
+# and grade regardless of number of subjects
+
+#accepts marks for any number of subjects
+#calculate total and percentage
+#determine the grade
+#return the percentage and grade
+
+def calculate(subject):
+    for i in subject:
+        total+=subject
+        count=1
+        count=count*100
+        per=(total/count)*100
+        if per>=35 and per<=45:
+            grade="C"
+        elif per>=45 and per<=70:
+            grade="B"
+        elif per>=70 and per<=80:
+            grade="A"
+        elif per>=80 and per<=90:
+            grade="A+"
+        else:
+            grade="O"
+            
+        
+        
+        

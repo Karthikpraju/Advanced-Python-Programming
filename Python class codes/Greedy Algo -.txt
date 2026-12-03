@@ -1,0 +1,20 @@
+Greedy Algo :-
+it is a problem solving technique in which we have to make a best possible choice at the current at the current step
+--> it takes the maximum immediate benefit !
+
+the coin problem where we select the coins to meet the required target !!
+
+first step: we will be starting with one note
+second step: we find the best available choice and take that
+third step: we will remove the used coin form the consideration 
+forth step: we will repeat until the problem is solved
+
+--> arrival time and the time taken during the stop! gives us the departure time !
+Q5: greedy algorithms and two pointers!
+solved!!
+
+interview -- atleast moderate level 
+	number problem :  ulgy, normal, ###amstrong###, happy, automorphic, neon, prime, GCD, LCM, Fibbonacci, Factorials, perfect! 
+why do we use lamda function?
+--> use to reduce the lines of code
+--> used for anonymous objects

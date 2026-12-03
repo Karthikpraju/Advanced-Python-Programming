@@ -1,0 +1,29 @@
+n = int(input())
+arrival = []
+departure = []
+
+# Fixed: added 'n' to the range
+for i in range(n):
+    start, stop = map(int, input().split())
+    arrival.append(start)
+    departure.append(start + stop)
+
+arrival.sort()
+departure.sort()
+
+i = 1  # next arrival time (2nd train)
+j = 0  # earliest departing (1st train)
+
+platform = 1
+max_platform = 1
+
+while i < n and j < n:
+    if arrival[i] < departure[j]:
+        platform += 1
+        max_platform = max(max_platform, platform)
+        i += 1
+    else:
+        platform -= 1
+        j += 1
+
+print(max_platform)

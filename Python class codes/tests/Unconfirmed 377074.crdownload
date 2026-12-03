@@ -1,0 +1,7 @@
+[pytest]
+; testpaths = Tests
+; python_files = test_*.py
+markers = 
+    smoke: quick essential Tests
+    slow: tests that take longer to run
+

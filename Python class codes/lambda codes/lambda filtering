@@ -1,0 +1,6 @@
+marks=list(map(int,input("enter student marks:").split()))
+names=list(map(str,input("Enter student names:").split()))
+eligible=list(map(lambda mark: mark>=80,marks,names))
+
+print("all marks",marks)
+print("Scholarship list",eligible)
