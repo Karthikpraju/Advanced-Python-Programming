@@ -34,11 +34,6 @@ def student_marks_system():
                 print(f"Record saved for {name}.")
 
 
-
-
-
-
-
              except AssertionError as e:
                  print("Assertion Error:", e)
              except ValueError:
